@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritika Bagoria Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Montserrat', sans-serif;}
+    body {background-color:#fff0f6; color:#000; scroll-behavior:smooth;}
+    a {text-decoration:none; color:inherit;}
+
+    /* Header & Nav */
+    header {text-align:center; padding:50px 20px;}
+    header h1 {font-size:3rem; font-weight:900; color:#ff4d94; transition:0.3s;}
+    header p.roles {font-size:1.2rem; margin-top:5px; font-weight:bold; color:#000;}
+    header p.tagline {font-size:1.1rem; margin-top:5px; font-weight:normal; color:#000;}
+
+    nav {background:#ffe6f2; padding:10px 0; text-align:center; margin-bottom:30px; position:sticky; top:0; z-index:100;}
+    nav a {margin:0 15px; font-weight:bold; color:#000; transition:0.3s;}
+    nav a:hover {color:#ff4d94;}
+
+    .container {width:90%; max-width:1200px; margin:auto; padding:20px 0;}
+
+    h2 {font-size:2rem; margin-bottom:20px; color:#000; text-align:center; font-weight:bold;}
+    section {margin-bottom:80px; opacity:0; transform:translateY(50px); transition:all 0.8s ease;}
+    .visible {opacity:1; transform:translateY(0);}
+
+    .about {text-align:center; font-size:1.1rem; line-height:1.8; color:#000;}
+    .about strong {color:#000;}
+
+    /* Skills Section */
+    .skills-container {display:flex; justify-content:center; flex-wrap:wrap; gap:30px;}
+    .skill-section {background:#fff; padding:20px 30px; border-radius:15px; min-width:220px; transition:0.3s;}
+    .skill-section:hover {transform:translateY(-5px); box-shadow:0 10px 20px rgba(0,0,0,0.2);}
+    .skill-section h3 {font-weight:bold; color:#000; margin-bottom:15px;}
+    .skill-section p {font-weight:normal; color:#000; line-height:1.6;}
+
+    .skill-bar {background:#e0e0e0; border-radius:50px; overflow:hidden; height:20px; margin-bottom:10px;}
+    .skill-bar-inner {height:100%; width:0%; background:#000; border-radius:50px; transition:width 2s ease;}
+
+    /* Experience Section */
+    .experience-container {display:flex; flex-direction:column; gap:20px; max-width:900px; margin:auto;}
+    .experience-card {background:#fff; padding:20px 25px; border-radius:15px; transition:0.3s;}
+    .experience-card:hover {transform:translateY(-5px); box-shadow:0 10px 20px rgba(0,0,0,0.2);}
+    .experience-card h3 {color:#000; font-weight:bold; margin-bottom:10px;}
+    .experience-card p {color:#000; font-weight:normal; line-height:1.6;}
+
+    /* Projects */
+    .projects {display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:25px;}
+    .project-card {background:#fff; padding:25px; border-radius:20px; text-align:center; transition:0.3s;}
+    .project-card:hover {transform:translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.2);}
+    .project-card h3 {color:#000; font-weight:bold; margin-bottom:15px;}
+    .project-card p {color:#000; margin-bottom:10px; font-weight:normal;}
+    .project-card strong {font-weight:bold;}
+    .btn {display:inline-block; padding:10px 20px; border-radius:50px; background:#ff4d94; color:#fff; font-weight:bold; transition:0.3s;}
+    .btn:hover {background:#ff1a75; transform:scale(1.05);}
+
+    /* Contact Section */
+    .contact-container {display:flex; flex-direction:column; align-items:flex-start; gap:15px; max-width:500px; margin:auto; font-size:1.1rem; color:#000;}
+    .contact-container a {text-decoration:none; color:#000; display:flex; align-items:center; gap:8px; transition:0.3s;}
+    .contact-container a:hover {color:#ff4d94;}
+
+    /* Footer */
+    footer {text-align:center; padding:30px 0; color:#000; font-weight:normal;}
+
+    /* Responsive */
+    @media(max-width:768px){
+        .skills-container {flex-direction:column; align-items:center;}
+        .projects {grid-template-columns:1fr;}
+        header h1 {font-size:2.2rem;}
+    }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Ritika Bagoria</h1>
+    <p class="roles">AI & ML | Data Science | Full Stack Developer</p>
+    <p class="tagline">Building intelligent systems and advanced AI solutions for real problems.</p>
+</header>
+
+<div class="container">
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p class="about">
+            I am Ritika Bagoria, passionate about creating impactful AI & ML solutions and Full Stack applications.  
+            <br><strong>B.Tech in Artificial Intelligence & Data Science, CGPA: 9.6</strong>  
+            <br>I let my hard work, knowledge, and projects speak louder than aesthetics.
+        </p>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills">
+        <h2>Skills & Tools</h2>
+        <div class="skills-container">
+            <div class="skill-section">
+                <h3>AI & ML Skills</h3>
+                <p>Python, Machine Learning, Deep Learning, Data Analysis, Gen AI, LLM, RAG</p>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="90%"></div></div>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="80%"></div></div>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="70%"></div></div>
+            </div>
+            <div class="skill-section">
+                <h3>Programming</h3>
+                <p>Python, SQL, MERN Stack (MongoDB, Express, React, Node), FastAPI, Streamlit</p>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="90%"></div></div>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="85%"></div></div>
+            </div>
+            <div class="skill-section">
+                <h3>Libraries & Tools</h3>
+                <p>Pandas, Numpy, Scikit-Learn, TensorFlow, PyTorch, Azure, MongoDB</p>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="80%"></div></div>
+                <div class="skill-bar"><div class="skill-bar-inner" data-width="70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="experience-container">
+            <div class="experience-card">
+                <h3>Salesforce Internship</h3>
+                <p>Learn about Salesforce Cloud, CRM, and other Salesforce tools.</p>
+            </div>
+            <div class="experience-card">
+                <h3>Data Science Intern – Celebal Technologies</h3>
+                <p>Applied data cleaning, analysis, predictive modeling, feature evalution and learn about Gen-AI and literature-based AI solutions.</p>
+            </div>
+            <div class="experience-card">
+                <h3>AI & ML Intern – Fulminous Software</h3>
+                <p>Worked on the Advanced AI Tutor (Gurukul Project), gaining experience in RAG (Retrieval Augmented Generation), LLM and AI model integration.</p>
+            </div>
+            <div class="experience-card">
+                <h3>AI Training – Infosys AI Program</h3>
+                <p>Completed Azure AI Lab training, learned AI concepts, real-world problem solving using AI, and hands-on lab experiments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Main Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Fake Medicine Detection</h3>
+                <p>AI & ML modules detect whether a medicine is real or fake.</p>
+                <p><strong>Tools & Tech:</strong> Python, OpenCV, TensorFlow, FastAPI, Streamlit</p>
+                <a href="https://github.com/ritika312006/Fake-Medicine-Detection" target="_blank" class="btn">View on GitHub</a>
+            </div>
+            <div class="project-card">
+                <h3>AI CCTV Monitoring</h3>
+                <p>Monitors live camera feeds and detects unusual events using AI.</p>
+                <p><strong>Tools & Tech:</strong> Python, OpenCV, TensorFlow, PyTorch</p>
+                <a href="https://github.com/ritika312006/AI-CCTV-Project" target="_blank" class="btn">View on GitHub</a>
+            </div>
+            <div class="project-card">
+                <h3>CLV Prediction</h3>
+                <p>Predicts customer lifetime value using machine learning and analytics.</p>
+                <p><strong>Tools & Tech:</strong> Python, Pandas, NumPy, Scikit-Learn, Streamlit</p>
+                <a href="https://github.com/ritika312006/CLV-Prediction" target="_blank" class="btn">View on GitHub</a>
+            </div>
+            <div class="project-card">
+                <h3>PrepAI</h3>
+                <p>A full-stack project applying AI to create an adaptive learning platform.</p>
+                <p><strong>Tools & Tech:</strong> Python, FastAPI, React, Node.js, MongoDB, Streamlit</p>
+                <a href="https://github.com/ritika312006/PrepAI" target="_blank" class="btn">View on GitHub</a>
+            </div>
+        </div>
+        <p style="text-align:center;margin-top:20px;font-weight:bold;">
+            Other projects available on <a href="https://github.com/ritika312006" target="_blank" class="btn">GitHub</a>
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-container">
+            <p><strong>Phone :</strong> <a href="tel:+919119101500">+91 9119101500</a></p>
+            <p><strong>Email :</strong> <a href="mailto:bagoriaritika@gmail.com">bagoriaritika@gmail.com</a></p>
+            <p><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/ritika-bagoria-90848a302" target="_blank">LinkedIn Profile</a></p>
+            <p><strong>GitHub :</strong> <a href="https://github.com/ritika312006" target="_blank">GitHub Profile</a></p>
+            <p><strong>Resume :</strong> <a href="Ritika_Bagoria_Resume.pdf" target="_blank">Download Resume</a></p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    &copy; 2026 Ritika Bagoria | Don’t judge by pink color; my work will make the real impact:)
+</footer>
+
+<script>
+    // Scroll fade-in effect
+    const sections = document.querySelectorAll('section');
+    const skillBars = document.querySelectorAll('.skill-bar-inner');
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('visible');
+
+                // Animate skill bars
+                if(entry.target.id === 'skills'){
+                    skillBars.forEach(bar => {
+                        bar.style.width = bar.getAttribute('data-width');
+                    });
+                }
+            }
+        });
+    }, {threshold: 0.2});
+
+    sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
